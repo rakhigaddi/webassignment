@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .resume-container {
+      max-width: 820px;
+      background: #fff;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+
+    h3 {
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-top: 25px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      border-left: 4px solid #3b82f6;
+      padding-left: 10px;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .skill-box {
+      display: inline-block;
+      background: #dbeafe;
+      padding: 6px 12px;
+      border-radius: 6px;
+      margin: 5px;
+      font-size: 14px;
+      color: #1e40af;
+    }
+
+    .contact p {
+      margin: 4px 0;
+      color: #444;
+    }
+
+    /* Minimal styling for button */
+    .download-btn, .back-btn {
+      display: inline-block;
+      padding: 10px 16px;
+      background: #3b82f6;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    .back-btn {
+      background: #555;
+    }
+
+    @media (max-width: 600px) {
+      .resume-container {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="resume" class="resume-container">
+    <h1>Rakhi Gaddi</h1>
+    <p class="subtitle">Student</p>
+
+    <!-- CONTACT -->
+    <div class="section">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact">
+        <p>Email: avrakhigaddi.10b@gmail.com</p>
+        <p>Phone: 8431574962</p>
+        <p>Location:Belagavi, India</p>
+      </div>
+    </div>
+
+    <!-- PROFILE SUMMARY -->
+    <div class="section">
+      <h2 class="section-title">Profile Summary</h2>
+      <p>
+        Highly motivated student with strong interest in programming, web
+        development, and problem-solving. Skilled in HTML, CSS, and Python,
+        and eager to gain hands-on experience by working on real projects.
+      </p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      <h3>Bachelor of Computer Science & Engineering</h3>
+      <p>Maratha Mandal Engineering College Belagavi  | 2024–2027</p>
+      <ul>
+        <li>CGPA: 7.0</li>
+        <li>Subjects:  Basic knowledge for java Programming, Web Development, Data Structures</li>
+      </ul>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+      <h2 class="section-title">Skills</h2>
+      <span class="skill-box">HTML</span>
+      <span class="skill-box">CSS</span>
+      <span class="skill-box">JavaScript Basics</span>
+      <span class="skill-box">Python</span>
+      <span class="skill-box">DBMS</span>
+      <span class="skill-box">Communication</span>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <h3>Website</h3>
+      <ul>
+        <li>AI Powered GYM Trainer.</li>
+      </ul>
+    </div>
+
+    <!-- LANGUAGES -->
+    <div class="section">
+      <h2 class="section-title">Languages</h2>
+      <ul>
+        <li>English </li>
+        <li>Hindi</li>
+		    <li>kannada</li>
+      </ul>
+    </div>
+
+    <!-- Download Button -->
+    <a class="download-btn" onclick="generatePDF()">Download Resume PDF</a>
+
+    <!-- Back to Profile -->
+    <a class="back-btn" href="index.html">Back to Profile</a>
+  </div>
+
+  <!-- html2pdf CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+
+  <script>
+    function generatePDF() {
+      const resume = document.getElementById("resume");
+
+      html2pdf()
+        .from(resume)
+        .set({
+          margin: 10,
+          filename: 'Rakhi_Gaddi_Resume.pdf',
+          html2canvas: { scale: 2 },
+          jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+        })
+        .save();
+    }
+  </script>
+
+</body>
+</html>

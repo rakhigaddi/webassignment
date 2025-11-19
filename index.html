@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Modern Profile Page</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: #f2f2f2;
+    }
+
+    header {
+        background: #4a148c;
+        padding: 40px 0;
+        text-align: center;
+        color: white;
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile-pic {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        display: block;
+        margin: 0 auto;
+        object-fit: cover;
+        border: 5px solid #4a148c;
+    }
+
+    h2 {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 26px;
+        color: #333;
+    }
+
+    .info {
+        text-align: center;
+        margin: 15px 0;
+        color: #555;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .btn {
+        display: block;
+        width: fit-content;
+        margin: 20px auto 0;
+        padding: 12px 25px;
+        background: #4a148c;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #6a1bb1;
+    }
+</style>
+
+</head>
+<body>
+
+<header>My Profile</header>
+
+<div class="container">
+  <center><img src="profile.jpg" width="200" height="200" class="profile-img" alt="profile"></center>
+
+    <h2>Rakhi S. Gaddi</h2>
+
+    <div class="info">
+        Email: avrakhigaddi.10b@gmail.com <br>
+        Phone: 8431574962 <br>
+        Location: India
+    </div>
+
+    <a href="resume.html" class="btn">View Full Resume</a>
+
+</div>
+
+</body>
+</html>
